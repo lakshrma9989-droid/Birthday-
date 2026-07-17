@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ff9ecb,#ffd6e8,#fff5f8);
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+overflow:hidden;
+}
+.card{
+background:rgba(255,255,255,.9);
+padding:30px;
+max-width:700px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+text-align:center;
+}
+h1{color:#ff2f75;font-size:2.2em;}
+p{font-size:1.1em;line-height:1.7;color:#444;}
+.heart{
+position:fixed;
+top:-20px;
+font-size:22px;
+animation:fall 8s linear infinite;
+opacity:.8;
+}
+@keyframes fall{
+to{transform:translateY(110vh) rotate(360deg);}
+}
+button{
+padding:12px 24px;
+font-size:16px;
+border:none;
+border-radius:999px;
+background:#ff2f75;
+color:white;
+cursor:pointer;
+}
+.hidden{display:none;margin-top:20px;}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>🎉 Happy Birthday Motu ❤️</h1>
+<p>
+To my Puchkii, Meri Jaan, Malkin Ji... 💖<br><br>
+Aaj ka din sirf tumhara hai. Thank you for making my life happier,
+brighter and more beautiful. Tumhari smile meri favourite place hai.
+I hope tumhari life hamesha happiness, success aur endless smiles se bhari rahe.
+<br><br>
+I love you so much. ❤️
+</p>
+
+<button onclick="document.getElementById('msg').classList.remove('hidden')">
+Click Here 🥹
+</button>
+
+<div id="msg" class="hidden">
+<h2>💌 One More Thing...</h2>
+<p>
+No matter kitne birthdays aaye,
+meri favourite person hamesha tum hi rahogi.
+Happy Birthday, Chetna. ❤️🎂<br><br>
+– Tumhara ❤️
+</p>
+</div>
+</div>
+
+<script>
+for(let i=0;i<25;i++){
+ const h=document.createElement("div");
+ h.className="heart";
+ h.innerHTML="💖";
+ h.style.left=Math.random()*100+"vw";
+ h.style.animationDelay=(Math.random()*8)+"s";
+ h.style.fontSize=(18+Math.random()*18)+"px";
+ document.body.appendChild(h);
+}
+</script>
+</body>
+</html>
